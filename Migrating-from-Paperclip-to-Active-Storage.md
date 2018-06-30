@@ -20,6 +20,8 @@ heroku run rake storage:prepare
 
 # Step 2: Move files over to Active Storage
 
+## Local
+
 ```
 git checkout tags/active-storage-step-2
 bundle exec rails db:migrate
