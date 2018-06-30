@@ -17,3 +17,21 @@ git push -f heroku active-storage-step-1^{}:master
 heroku run rails db:migrate
 heroku run rake storage:prepare
 ```
+
+# Step 2: Move files over to Active Storage
+
+```
+git checkout tags/active-storage-step-2
+bundle exec rails db:migrate
+bundle exec rake storage:migrate
+```
+
+## Heroku
+
+```
+git push -f heroku active-storage-step-2^{}:master
+heroku run rails db:migrate
+heroku run:detached rake storage:migrate
+```
+
+This will likely take a long time; leave it to run overnight.
