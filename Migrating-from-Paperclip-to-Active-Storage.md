@@ -36,4 +36,4 @@ heroku run rails db:migrate
 heroku run:detached rake storage:migrate
 ```
 
-This will likely take a long time; leave it to run overnight. Make a note of the `heroku logs --app APPNAME --dyno run.XXXX` command to keep track of the progress.
+This will likely take a couple of hours; make a note of the `heroku logs --app APPNAME --dyno run.XXXX` command to keep track of the progress.
