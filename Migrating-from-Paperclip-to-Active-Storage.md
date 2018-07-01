@@ -37,3 +37,7 @@ heroku run:detached rake storage:migrate
 ```
 
 This will likely take a couple of hours; make a note of the `heroku logs --app APPNAME --dyno run.XXXX` command to keep track of the progress.
+
+# Step 3: Done
+
+Denali should be ready to deploy master now.
